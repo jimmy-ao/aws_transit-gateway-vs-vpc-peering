@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <marker id="ah-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/>
+    </marker>
+    <marker id="ah-dark" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+    <marker id="ah-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/>
+    </marker>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1.5" flood-color="#0f172a" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="760" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="40" y="44" font-size="22" font-weight="bold" fill="#0f172a">VPC Peering lab</text>
+  <text x="40" y="68" font-size="13" fill="#64748b">peering/ stack · one account · one Region · one AZ ID</text>
+
+  <!-- Laptop -->
+  <g filter="url(#sh)">
+    <rect x="150" y="84" width="170" height="54" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(165,98)">
+    <rect x="0" y="0" width="26" height="17" rx="2" fill="none" stroke="#334155" stroke-width="2"/>
+    <rect x="-4" y="19" width="34" height="4" rx="1.5" fill="#334155"/>
+  </g>
+  <text x="203" y="108" font-size="13" font-weight="bold" fill="#0f172a">You</text>
+  <text x="203" y="126" font-size="11" fill="#64748b">AWS CLI v2</text>
+
+  <!-- Region -->
+  <rect x="40" y="160" width="1120" height="470" rx="10" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="8 5"/>
+  <rect x="866" y="150" width="280" height="22" rx="4" fill="#ffffff"/>
+  <text x="1140" y="166" text-anchor="end" font-size="13" font-weight="bold" fill="#475569">Region eu-north-1 · AZ eun1-az1</text>
+
+  <!-- ================= VPC A ================= -->
+  <rect x="70" y="190" width="300" height="420" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="86" y="214" font-size="15" font-weight="bold" fill="#1d4ed8">VPC A</text>
+  <text x="146" y="214" font-size="13" fill="#1d4ed8">10.10.0.0/16</text>
+  <rect x="86" y="226" width="268" height="196" rx="6" fill="#ffffff" stroke="#93c5fd" stroke-dasharray="5 3"/>
+  <text x="96" y="243" font-size="11" fill="#2563eb">private subnet 10.10.1.0/24</text>
+
+  <!-- EICE card -->
+  <g filter="url(#sh)"><rect x="110" y="252" width="220" height="46" rx="6" fill="#ffffff" stroke="#334155"/></g>
+  <g transform="translate(122,263)">
+    <rect x="0" y="0" width="24" height="24" rx="4" fill="#7c3aed"/>
+    <circle cx="9" cy="12" r="4.5" fill="none" stroke="#fff" stroke-width="2"/>
+    <path d="M13 12 H21 M18 12 V16 M21 12 V15" stroke="#fff" stroke-width="2" fill="none"/>
+  </g>
+  <text x="156" y="272" font-size="12" font-weight="bold" fill="#0f172a">EC2 Instance Connect</text>
+  <text x="156" y="288" font-size="11" fill="#64748b">Endpoint · no hourly fee</text>
+
+  <!-- EC2 A -->
+  <g filter="url(#sh)"><rect x="110" y="330" width="220" height="62" rx="6" fill="#ffffff" stroke="#334155"/></g>
+  <g transform="translate(122,344)">
+    <rect x="0" y="0" width="32" height="32" rx="5" fill="#ea580c"/>
+    <rect x="8" y="8" width="16" height="16" rx="2" fill="none" stroke="#fff" stroke-width="2"/>
+    <path d="M12 4 V8 M20 4 V8 M12 24 V28 M20 24 V28 M4 12 H8 M4 20 H8 M24 12 H28 M24 20 H28" stroke="#fff" stroke-width="1.6"/>
+  </g>
+  <text x="166" y="356" font-size="12" font-weight="bold" fill="#0f172a">l-ec2-eun1-a-test</text>
+  <text x="166" y="372" font-size="11" fill="#64748b">t3.micro · AL2023</text>
+  <text x="166" y="386" font-size="11" fill="#64748b">MTU 9001</text>
+
+  <!-- RT A -->
+  <rect x="86" y="432" width="268" height="62" rx="6" fill="#ffffff" stroke="#2563eb"/>
+  <g transform="translate(96,446)">
+    <rect x="0" y="0" width="20" height="16" rx="2" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+    <path d="M0 5.5 H20 M0 10.5 H20 M7 0 V16" stroke="#2563eb" stroke-width="1.2"/>
+  </g>
+  <text x="124" y="449" font-size="11" font-weight="bold" fill="#0f172a">Route table</text>
+  <text x="124" y="465" font-size="11" font-family="DejaVu Sans Mono, monospace" fill="#334155">10.20.0.0/16 → pcx-a-b</text>
+  <text x="124" y="482" font-size="11" font-family="DejaVu Sans Mono, monospace" fill="#dc2626">10.30.0.0/16 → pcx-a-b ?!</text>
+
+  <!-- note A -->
+  <rect x="86" y="504" width="268" height="94" rx="6" fill="#fefce8" stroke="#ca8a04"/>
+  <text x="98" y="524" font-size="11" font-weight="bold" fill="#854d0e">Security</text>
+  <text x="98" y="541" font-size="11" fill="#713f12">• No IGW, no NAT, no public IP</text>
+  <text x="98" y="557" font-size="11" fill="#713f12">• SSH only from the endpoint's SG</text>
+  <text x="98" y="573" font-size="11" fill="#713f12">• IMDSv2 required</text>
+  <text x="98" y="589" font-size="11" fill="#713f12">• Requester side of pcx-a-b</text>
+
+  <!-- ================= VPC B ================= -->
+  <rect x="450" y="190" width="300" height="420" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="466" y="214" font-size="15" font-weight="bold" fill="#6d28d9">VPC B</text>
+  <text x="526" y="214" font-size="13" fill="#6d28d9">10.20.0.0/16</text>
+  <rect x="466" y="226" width="268" height="196" rx="6" fill="#ffffff" stroke="#c4b5fd" stroke-dasharray="5 3"/>
+  <text x="476" y="243" font-size="11" fill="#7c3aed">private subnet 10.20.1.0/24</text>
+
+  <g filter="url(#sh)"><rect x="490" y="330" width="220" height="62" rx="6" fill="#ffffff" stroke="#334155"/></g>
+  <g transform="translate(502,344)">
+    <rect x="0" y="0" width="32" height="32" rx="5" fill="#ea580c"/>
+    <rect x="8" y="8" width="16" height="16" rx="2" fill="none" stroke="#fff" stroke-width="2"/>
+    <path d="M12 4 V8 M20 4 V8 M12 24 V28 M20 24 V28 M4 12 H8 M4 20 H8 M24 12 H28 M24 20 H28" stroke="#fff" stroke-width="1.6"/>
+  </g>
+  <text x="546" y="356" font-size="12" font-weight="bold" fill="#0f172a">l-ec2-eun1-b-test</text>
+  <text x="546" y="372" font-size="11" fill="#64748b">HTTP :8080</text>
+  <text x="546" y="386" font-size="11" fill="#64748b">"Hello from vpc-b"</text>
+
+  <rect x="466" y="432" width="268" height="62" rx="6" fill="#ffffff" stroke="#7c3aed"/>
+  <g transform="translate(476,446)">
+    <rect x="0" y="0" width="20" height="16" rx="2" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+    <path d="M0 5.5 H20 M0 10.5 H20 M7 0 V16" stroke="#7c3aed" stroke-width="1.2"/>
+  </g>
+  <text x="504" y="449" font-size="11" font-weight="bold" fill="#0f172a">Route table</text>
+  <text x="504" y="465" font-size="11" font-family="DejaVu Sans Mono, monospace" fill="#334155">10.10.0.0/16 → pcx-a-b</text>
+  <text x="504" y="482" font-size="11" font-family="DejaVu Sans Mono, monospace" fill="#334155">10.30.0.0/16 → pcx-b-c</text>
+
+  <rect x="466" y="504" width="268" height="94" rx="6" fill="#fefce8" stroke="#ca8a04"/>
+  <text x="478" y="524" font-size="11" font-weight="bold" fill="#854d0e">Security</text>
+  <text x="478" y="541" font-size="11" fill="#713f12">• SG allows 10.10.0.0/16 and</text>
+  <text x="478" y="557" font-size="11" fill="#713f12">   10.30.0.0/16 (all protocols)</text>
+  <text x="478" y="573" font-size="11" fill="#713f12">• Has routes to both A and C,</text>
+  <text x="478" y="589" font-size="11" fill="#713f12">   but will never relay A ↔ C</text>
+
+  <!-- ================= VPC C ================= -->
+  <rect x="830" y="190" width="300" height="420" rx="10" fill="#f0fdfa" stroke="#0d9488" stroke-width="2"/>
+  <text x="846" y="214" font-size="15" font-weight="bold" fill="#0f766e">VPC C</text>
+  <text x="906" y="214" font-size="13" fill="#0f766e">10.30.0.0/16</text>
+  <rect x="846" y="226" width="268" height="196" rx="6" fill="#ffffff" stroke="#5eead4" stroke-dasharray="5 3"/>
+  <text x="856" y="243" font-size="11" fill="#0d9488">private subnet 10.30.1.0/24</text>
+  <text x="856" y="262" font-size="11" font-style="italic" fill="#64748b">optional: transitivity_demo = true</text>
+
+  <g filter="url(#sh)"><rect x="870" y="330" width="220" height="62" rx="6" fill="#ffffff" stroke="#334155"/></g>
+  <g transform="translate(882,344)">
+    <rect x="0" y="0" width="32" height="32" rx="5" fill="#ea580c"/>
+    <rect x="8" y="8" width="16" height="16" rx="2" fill="none" stroke="#fff" stroke-width="2"/>
+    <path d="M12 4 V8 M20 4 V8 M12 24 V28 M20 24 V28 M4 12 H8 M4 20 H8 M24 12 H28 M24 20 H28" stroke="#fff" stroke-width="1.6"/>
+  </g>
+  <text x="926" y="356" font-size="12" font-weight="bold" fill="#0f172a">l-ec2-eun1-c-test</text>
+  <text x="926" y="372" font-size="11" fill="#64748b">HTTP :8080</text>
+  <text x="926" y="386" font-size="11" fill="#64748b">"Hello from vpc-c"</text>
+
+  <rect x="846" y="432" width="268" height="62" rx="6" fill="#ffffff" stroke="#0d9488"/>
+  <g transform="translate(856,446)">
+    <rect x="0" y="0" width="20" height="16" rx="2" fill="none" stroke="#0d9488" stroke-width="1.6"/>
+    <path d="M0 5.5 H20 M0 10.5 H20 M7 0 V16" stroke="#0d9488" stroke-width="1.2"/>
+  </g>
+  <text x="884" y="449" font-size="11" font-weight="bold" fill="#0f172a">Route table</text>
+  <text x="884" y="465" font-size="11" font-family="DejaVu Sans Mono, monospace" fill="#334155">10.20.0.0/16 → pcx-b-c</text>
+  <text x="884" y="482" font-size="11" font-family="DejaVu Sans Mono, monospace" fill="#94a3b8">(no route to A)</text>
+
+  <rect x="846" y="504" width="268" height="94" rx="6" fill="#fefce8" stroke="#ca8a04"/>
+  <text x="858" y="524" font-size="11" font-weight="bold" fill="#854d0e">Security</text>
+  <text x="858" y="541" font-size="11" fill="#713f12">• SG wide open to A and B</text>
+  <text x="858" y="557" font-size="11" fill="#713f12">   on purpose: if A can't reach</text>
+  <text x="858" y="573" font-size="11" fill="#713f12">   C, the SG is not to blame</text>
+
+  <!-- ================= Peering links ================= -->
+  <line x1="370" y1="352" x2="450" y2="352" stroke="#64748b" stroke-width="6" stroke-linecap="round" opacity="0.55"/>
+  <line x1="750" y1="352" x2="830" y2="352" stroke="#64748b" stroke-width="6" stroke-linecap="round" opacity="0.55"/>
+
+  <!-- ================= Flows ================= -->
+  <!-- 1: You -> EICE -->
+  <line x1="300" y1="138" x2="300" y2="250" stroke="#334155" stroke-width="2" marker-end="url(#ah-dark)"/>
+  <!-- 2: EICE -> EC2 A -->
+  <line x1="300" y1="298" x2="300" y2="328" stroke="#334155" stroke-width="2" marker-end="url(#ah-dark)"/>
+  <!-- 3: EC2 A -> pcx -> EC2 B -->
+  <path d="M330 352 H372 M448 352 H488" stroke="#16a34a" stroke-width="2.5" fill="none" marker-end="url(#ah-green)"/>
+  <g filter="url(#sh)"><rect x="372" y="328" width="76" height="48" rx="6" fill="#ffffff" stroke="#475569" stroke-width="1.5"/></g>
+  <circle cx="401" cy="342" r="6" fill="none" stroke="#475569" stroke-width="2.2"/>
+  <circle cx="411" cy="342" r="6" fill="none" stroke="#475569" stroke-width="2.2"/>
+  <text x="410" y="368" font-size="11" font-weight="bold" fill="#0f172a" text-anchor="middle">pcx-a-b</text>
+
+  <g filter="url(#sh)"><rect x="752" y="328" width="76" height="48" rx="6" fill="#ffffff" stroke="#475569" stroke-width="1.5"/></g>
+  <circle cx="781" cy="342" r="6" fill="none" stroke="#475569" stroke-width="2.2"/>
+  <circle cx="791" cy="342" r="6" fill="none" stroke="#475569" stroke-width="2.2"/>
+  <text x="790" y="368" font-size="11" font-weight="bold" fill="#0f172a" text-anchor="middle">pcx-b-c</text>
+
+  <!-- 4: EC2 A -> C via B: dropped at B -->
+  <path d="M260 392 V410 H596" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="7 5" fill="none"/>
+  <circle cx="610" cy="410" r="12" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <path d="M604 404 L616 416 M616 404 L604 416" stroke="#dc2626" stroke-width="2.5"/>
+  <path d="M624 410 H866" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="3 6" opacity="0.35" marker-end="url(#ah-red)"/>
+  <text x="626" y="402" font-size="10" fill="#b91c1c">dropped: no transit</text>
+
+  <!-- step badges -->
+  <g font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">
+    <circle cx="318" cy="200" r="11" fill="#334155"/><text x="318" y="204">1</text>
+    <circle cx="318" cy="313" r="11" fill="#334155"/><text x="318" y="317">2</text>
+    <circle cx="350" cy="338" r="11" fill="#16a34a"/><text x="350" y="342">3</text>
+    <circle cx="400" cy="410" r="11" fill="#dc2626"/><text x="400" y="414">4</text>
+  </g>
+
+  <!-- ================= Steps + Legend ================= -->
+  <g font-size="12" fill="#0f172a">
+    <text x="40" y="664" font-weight="bold">Flow</text>
+    <text x="40" y="684">1  SSH tunnel via the AWS API (aws ec2-instance-connect ssh)</text>
+    <text x="40" y="702">2  Endpoint opens TCP 22 to the instance in VPC A</text>
+    <text x="40" y="720">3  curl 10.20.1.x:8080 from A → pcx-a-b → B: works</text>
+    <text x="40" y="738">4  curl 10.30.1.x:8080 from A → pcx-a-b → B → C: dropped at B</text>
+  </g>
+
+  <rect x="760" y="648" width="400" height="100" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="776" y="668" font-size="12" font-weight="bold" fill="#0f172a">Legend</text>
+  <line x1="776" y1="688" x2="826" y2="688" stroke="#334155" stroke-width="2" marker-end="url(#ah-dark)"/>
+  <text x="836" y="692" font-size="11" fill="#334155">Admin access (SSH)</text>
+  <line x1="776" y1="708" x2="826" y2="708" stroke="#16a34a" stroke-width="2.5" marker-end="url(#ah-green)"/>
+  <text x="836" y="712" font-size="11" fill="#334155">Allowed traffic</text>
+  <line x1="776" y1="728" x2="826" y2="728" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <text x="836" y="732" font-size="11" fill="#334155">Dropped traffic</text>
+  <line x1="976" y1="688" x2="1020" y2="688" stroke="#64748b" stroke-width="6" stroke-linecap="round" opacity="0.55"/>
+  <text x="1030" y="692" font-size="11" fill="#334155">Peering link</text>
+  <rect x="976" y="700" width="44" height="16" rx="3" fill="#fefce8" stroke="#ca8a04"/>
+  <text x="1030" y="712" font-size="11" fill="#334155">Security notes</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphOTJmNjYwNy01MjM3LTQyZmItODEwYS05OWZiZjM5NzZjYjQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaN16Ned6yo6TX+fMsvrBCLAAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkYjFlMDc5NS04NDgyLTRkY2EtOGZiYS1iNjRiMjViYWUxNWFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoUZp8OIYJ6woWAH6/nJiEpwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggNeuCv3nmPJjGRhepifUPeSBp4wpOSwSJTVPqEiZg9UKkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaEMtuY09SP3mZ0oyk/ueMhcAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPjMEm9fkN7NRql3wW+OgFpsbsN9DpcA54FiAcZh78V/ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTfrZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmE5MmY2NjA3LTUyMzctNDJmYi04MTBhLTk5ZmJmMzk3NmNiNC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjI0MWM2MDkwLWQ5MDEtNDcxOC1iYTRhLTNlNTJmZjNlZDNjMXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCA164K/eeY8mMZGF6mJ9Q95IGnjCk5LBIlNU+oSJmD1QqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggwMi2xUUwbAgx5FMkMcb2CdOFv30MN/sIs7RMTU9yYpKiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggwB2A9dAYA26ShVH+9u5csL/8+tgOcIvoicc1EuYDqgx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQKVbpcE5aRAGeuvWRnaUKpGu1+9HDc/LnHJqmbthNH4bwv+2cfDx5p/pphMFNBvKkTAdLzH9Ji/IyCQ1ubCxTxQ=</c2pa:manifest></metadata></svg>
