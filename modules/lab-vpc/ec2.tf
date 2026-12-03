@@ -11,7 +11,8 @@ resource "aws_instance" "test" {
   }
 
   # Tiny HTTP server on port 8080 that answers with the VPC name.
-  user_data = <<-EOT
+  # Optionally drops a test file (big.bin) next to it, for TCP transfer tests.
+  user_data = join("", [<<-EOT
     #!/bin/bash
     mkdir -p /srv/lab
     echo "Hello from vpc-${var.name}" > /srv/lab/index.html
@@ -31,6 +32,8 @@ resource "aws_instance" "test" {
     systemctl daemon-reload
     systemctl enable --now lab-http.service
   EOT
+    , var.test_file_mb > 0 ? "head -c ${var.test_file_mb}M /dev/urandom > /srv/lab/big.bin\n" : ""
+  ])
 
   tags = {
     Name    = "${format(local.prefix, "ec2")}-test"

@@ -51,3 +51,15 @@ variable "eice_extra_ssh_cidrs" {
   type        = list(string)
   default     = []
 }
+
+variable "allow_pmtud" {
+  description = "Allow inbound ICMP 'fragmentation needed' (type 3, code 4) so Path MTU Discovery works"
+  type        = bool
+  default     = false
+}
+
+variable "test_file_mb" {
+  description = "Size in MB of a random test file served at /big.bin (0 = no file)"
+  type        = number
+  default     = 0
+}

@@ -109,6 +109,25 @@ resource "aws_vpc_security_group_ingress_rule" "instance_ssh_from_eice" {
   }
 }
 
+# Path MTU Discovery: let "fragmentation needed" messages back in.
+# Security groups don't allow them by default, even for replies to your own traffic.
+resource "aws_vpc_security_group_ingress_rule" "pmtud" {
+  count = var.allow_pmtud ? 1 : 0
+
+  security_group_id = aws_security_group.instance.id
+  ip_protocol       = "icmp"
+  from_port         = 3 # type: destination unreachable
+  to_port           = 4 # code: fragmentation needed and DF set
+  cidr_ipv4         = "0.0.0.0/0"
+  description       = "ICMP fragmentation needed (PMTUD)"
+
+  tags = {
+    Name    = "${format(local.prefix, "sgr")}-instance-pmtud"
+    Service = "securityGroupRule"
+    Purpose = var.purpose
+  }
+}
+
 resource "aws_ec2_instance_connect_endpoint" "this" {
   count = var.create_eice ? 1 : 0
 
